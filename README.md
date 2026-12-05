@@ -34,7 +34,7 @@ I'm a curious, self-driven full stack developer who enjoys building, fixing, and
 ### 🔧 FixMate — Full-Stack Repair Marketplace
 
 [![Live Demo](https://fixmate-client-site.vercel.app/)](#)
-[![GitHub Repository](https://github.com/rehat2007/fixmate)](#)
+[![GitHub Repository](https://github.com/rehat2007/fixmate_client)](#)
 
 A single platform addressing the difficulty customers face in finding reliable technicians, booking repair services, tracking job progress, and managing payments.
 

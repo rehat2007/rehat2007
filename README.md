@@ -1,6 +1,6 @@
 <!-- Profile README for https://github.com/rehat2007 -->
 
-![Profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A506B&height=190&section=header&text=Better%20Code%2C%20Bigger%20Dreams&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Rehat%20Islam%20%7C%20CS%20Student%20%7C%20Web%20Developer&descAlignY=60&descSize=15)
+![Profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A506B&height=190&section=header&text=Better%20Code%2C%20Bigger%20Dreams&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Rehat%20Islam%20%7C%20full%20stack%20Developer&descAlignY=60&descSize=15)
 
 # Hi, I'm Rehat Islam 👋
 
@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a curious, self-driven JavaScript developer who enjoys building, fixing, and understanding web applications. I specialize in the MERN stack and love breaking down complex problems into practical solutions. I independently conceptualize and develop projects, including RouteScope, an Express.js routing analysis tool, and FixMate, a platform connecting people with local service providers. I'm passionate about continuous learning, exploring new technologies, and collaborating with others to build meaningful software. My goal is to become an exceptional engineer who creates real value through thoughtful problem-solving and quality development.
+I'm a curious, self-driven full stack developer who enjoys building, fixing, and understanding web applications. I specialize in the MERN stack and love breaking down complex problems into practical solutions. I independently conceptualize and develop projects, including RouteScope, an Express.js routing analysis tool, and FixMate, a platform connecting people with local service providers. I'm passionate about continuous learning, exploring new technologies, and collaborating with others to build meaningful software. My goal is to become an exceptional engineer who creates real value through thoughtful problem-solving and quality development.
 
 ## 🛠️ Tech Stack
 

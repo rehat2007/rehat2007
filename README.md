@@ -31,14 +31,31 @@ I'm a curious, self-driven full stack developer who enjoys building, fixing, and
 
 ## 🚀 Featured Projects
 
-### 🛒 Bazar Dor (বাজার দর)
+### 🔧 FixMate — Full-Stack Repair Marketplace
 
-A market-price comparison app that helps users explore product prices across different markets.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![GitHub Repository](https://img.shields.io/badge/GitHub%20Repository-Source-181717?style=for-the-badge&logo=github)](#)
 
-[![Source Code](https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/rehat2007/Assignment-07)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://bazar-dor.vercel.app)
+A single platform addressing the difficulty customers face in finding reliable technicians, booking repair services, tracking job progress, and managing payments.
 
-**Built with:** Next.js · React · Tailwind CSS · MongoDB
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · Express.js · MongoDB · Better Auth · Stripe
+
+- Developed a full-stack repair marketplace with role-based access control and RESTful APIs for customers, technicians, and administrators.
+- Integrated Better Auth, JWT authentication, and Stripe Checkout with webhook verification to secure authentication and payment processing.
+- Implemented server-side booking validation, job status tracking, and payment verification to ensure reliable booking and transaction management.
+
+### 🧭 RouteScope — Static Express Route Analyzer
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![GitHub Repository](https://img.shields.io/badge/GitHub%20Repository-Source-181717?style=for-the-badge&logo=github)](#)
+
+A static Express.js analyzer that resolves nested routes and detects duplicate endpoints and missing authentication.
+
+**Tech Stack:** Node.js 20+ · Acorn · fast-glob · Commander.js · Chalk · Ora · Vitest · ESLint · Prettier · GitHub Actions
+
+- Built a mount-graph resolver to analyze nested Express routes, detect duplicate endpoints, and identify missing authentication.
+- Designed a five-stage static analysis pipeline using Acorn, supporting both CLI and library usage without executing untrusted code.
+- Published RouteScope v0.1.0 on npm with 10 passing tests, ~84% test coverage, and automated CI across Node.js 20, 22, and 24.
 
 
 ## 📊 GitHub Stats

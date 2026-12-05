@@ -33,8 +33,8 @@ I'm a curious, self-driven full stack developer who enjoys building, fixing, and
 
 ### 🔧 FixMate — Full-Stack Repair Marketplace
 
-[![Live Demo](https://fixmate-client-site.vercel.app/)](#)
-[![GitHub Repository](https://github.com/rehat2007/fixmate_client)](#)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://fixmate-client-site.vercel.app/)
+[![GitHub Repository](https://img.shields.io/badge/GitHub%20Repository-Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rehat2007/fixmate_client)
 
 A single platform addressing the difficulty customers face in finding reliable technicians, booking repair services, tracking job progress, and managing payments.
 
@@ -46,8 +46,8 @@ A single platform addressing the difficulty customers face in finding reliable t
 
 ### 🧭 RouteScope — Static Express Route Analyzer
 
-[![Live Demo](https://www.npmjs.com/package/routescope)](#)
-[![GitHub Repository](https://github.com/rehat2007/route_scope)](#)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-2563EB?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/routescope)
+[![GitHub Repository](https://img.shields.io/badge/GitHub%20Repository-Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rehat2007/route_scope)
 
 A static Express.js analyzer that resolves nested routes and detects duplicate endpoints and missing authentication.
 

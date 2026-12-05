@@ -4,7 +4,7 @@
 
 # Hi, I'm Rehat Islam 👋
 
-### Full Stack Web Developer | CS student
+### Full Stack Web Developer 
 
 [![Profile views](https://komarev.com/ghpvc/?username=rehat2007&style=flat-square&color=0e75b6)](https://github.com/rehat2007)
 [![GitHub followers](https://img.shields.io/github/followers/rehat2007?style=flat-square&logo=github&label=Followers)](https://github.com/rehat2007?tab=followers)
@@ -13,13 +13,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student in Bangladesh who enjoys building useful, user-friendly web applications. I learn by building projects, solving problems, and exploring modern web technologies.
-
-- 🌱 Exploring **Next.js**, React, and modern frontend development.
-- 🧭 Working on **WanderLast**, a tourism and travel-booking website.
-- 🛒 Built **Bazar Dor**, a market-price comparison web application.
-- 🧠 Practicing problem-solving and **Data Structures & Algorithms with JavaScript**.
-- 🎯 Focused on improving my skills through real projects.
+I'm a curious, self-driven JavaScript developer who enjoys building, fixing, and understanding web applications. I specialize in the MERN stack and love breaking down complex problems into practical solutions. I independently conceptualize and develop projects, including RouteScope, an Express.js routing analysis tool, and FixMate, a platform connecting people with local service providers. I'm passionate about continuous learning, exploring new technologies, and collaborating with others to build meaningful software. My goal is to become an exceptional engineer who creates real value through thoughtful problem-solving and quality development.
 
 ## 🛠️ Tech Stack
 
